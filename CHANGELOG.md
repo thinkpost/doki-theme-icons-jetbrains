@@ -4,6 +4,12 @@
 
 ## [Unreleased]
 
+#  88.5-1.6.2 [2026.3 Build Support]
+
+- Lowest supported version is now 2026.3
+- Compiles to the 2026.3 build
+- Bundled the Jackson JSON library, which is no longer shipped by the platform in all IDEs
+
 #  88.5-1.6.0 [2025.1 Build Support]
 
 - Lowest supported version is now 2025.1

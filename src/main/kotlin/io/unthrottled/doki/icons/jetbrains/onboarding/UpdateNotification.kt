@@ -20,12 +20,23 @@ private fun buildUpdateMessage(): String =
   """
   What's New?<br>
   <ul>
-    <li>Added initial 2025.1 build support.</li>
+    <li>Added initial 2026.3 build support.</li>
+    <li>Bundled the JSON library no longer shipped by the platform, so icons work in all 2026.3 IDEs.</li>
+  </ul>
+  更新内容<br>
+  <ul>
+    <li>新增对 2026.3 版本 IDE 的支持。</li>
+    <li>内置了平台不再附带的 JSON 库，图标可在所有 2026.3 IDE 中正常使用。</li>
+  </ul>
+  更新內容<br>
+  <ul>
+    <li>新增對 2026.3 版本 IDE 的支援。</li>
+    <li>內建了平台不再附帶的 JSON 函式庫，圖示可在所有 2026.3 IDE 中正常使用。</li>
   </ul>
   <br>See the <a href="https://github.com/doki-theme/doki-theme-icons-jetbrains#documentation">documentation</a> for features, usages, and configurations.
   <br>The <a href="https://github.com/doki-theme/doki-theme-icons-jetbrains/blob/master/CHANGELOG.md">changelog</a> is available for more details.
   <br><br>
-  Thanks for downloading!
+  Thanks for downloading! / 感谢下载！/ 感謝下載！
   </div>
   """.trimIndent()
 

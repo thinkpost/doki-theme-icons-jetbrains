@@ -73,15 +73,17 @@ object PluginService : Logging {
    * [externalPluginId] plugin ID from Plugin Repository database.
    */
   @JsonIgnoreProperties(ignoreUnknown = true)
-  data class IdeCompatibleUpdate(
-    @get:JsonProperty("id")
-    val externalUpdateId: String = "",
-    @get:JsonProperty("pluginId")
-    val externalPluginId: String = "",
-    @get:JsonProperty("pluginXmlId")
-    val pluginId: String = "",
-    val version: String = "",
-  )
+  class IdeCompatibleUpdate {
+    @field:JsonProperty("id")
+    var externalUpdateId: String = ""
+
+    @field:JsonProperty("pluginId")
+    var externalPluginId: String = ""
+
+    @field:JsonProperty("pluginXmlId")
+    var pluginId: String = ""
+    var version: String = ""
+  }
 
   private fun getLastCompatiblePluginUpdate(ids: Set<PluginId>): List<IdeCompatibleUpdate> {
     return try {
