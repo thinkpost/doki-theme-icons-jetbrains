@@ -40,7 +40,7 @@ A nice mix of cool and cute icons to compliment your favorite theme!
 
 - Manually:
 
-  Download the [latest release](https://github.com/doki-theme/doki-theme-icons-jetbrains/releases/latest) and install it manually using
+  Download the [latest release](https://github.com/thinkpost/doki-theme-icons-jetbrains/releases/latest) and install it manually using
   <kbd>Preferences</kbd> > <kbd>Plugins</kbd> > <kbd>⚙️</kbd> > <kbd>Install plugin from disk...</kbd>
 
 # Usage
@@ -84,13 +84,13 @@ I've built this project for my personal use, meaning I have custom tailored the 
 That being said, I've made this public so that I can share this with you.
 You probably have your own unique set up, meaning I've missed some icons that you use.
 
-[Feel free to take the time to fill out the icon request form.](https://github.com/doki-theme/doki-theme-icons-jetbrains/issues/new?assignees=Unthrottled&labels=enhancement&template=ICON_REQUEST.yml&title=%5BICON%5D%3A+).
+[Feel free to take the time to fill out the icon request form.](https://github.com/thinkpost/doki-theme-icons-jetbrains/issues/new?assignees=Unthrottled&labels=enhancement&template=ICON_REQUEST.yml&title=%5BICON%5D%3A+).
 Failure to completely fill out the form will most likely result in me closing & not working the issue.
 Please remember that my time is just as valuable as yours, plus I'm doing this just for you.
 
 ### Other Requests
 
-Feel free to [start a discussion](https://github.com/doki-theme/doki-theme-icons-jetbrains/discussions) about any feature that you might like.
+Feel free to [start a discussion](https://github.com/thinkpost/doki-theme-icons-jetbrains/discussions) about any feature that you might like.
 I do promise to keep an open mind about any features or enhancements you may want.
 Please keep in mind, just because you ask or submit a pull request does not necessarily mean you will get it.
 Just trying to manage your expectations. :)
