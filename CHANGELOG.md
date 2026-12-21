@@ -4,6 +4,12 @@
 
 ## [Unreleased]
 
+#  88.5-1.6.4 [New UI Icon Mappings]
+
+- Added icon mappings for the new UI `/expui` icon paths, so tool window stripe icons (Project, Run, Debug, Commit, TODO, Problems, Terminal, Services, ...) are themed again
+- Added icon mappings for bundled plugin tool windows (Terminal, Makefile, Database, GitHub/GitLab merge & pull requests, Remote Host)
+- Added icon mappings for some third-party plugin tool windows
+
 #  88.5-1.6.3 [Centered Update Notification]
 
 - The update notification is now shown centered in the IDE window
