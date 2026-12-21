@@ -30,6 +30,20 @@ class BrandedIconColorizerProvider(private val dokiTheme: DokiTheme) : PatcherPr
         // Laravel Idea
         "toolwindow.svg",
         "toolwindow_dark.svg",
+        // Kilo Code
+        "icons/kilo.svg",
+        "icons/kilo_dark.svg",
+        "icons/kilo@20x20.svg",
+        "icons/kilo@20x20_dark.svg",
+        // JetBrains Air (agent threads & chat tool windows)
+        "icons/air.svg",
+        "icons/air_dark.svg",
+        "icons/air@20x20.svg",
+        "icons/air@20x20_dark.svg",
+        "icons/chatToolWindowOpened.svg",
+        "icons/chatToolWindowOpened_dark.svg",
+        "icons/chatToolWindowClosed.svg",
+        "icons/chatToolWindowClosed_dark.svg",
       )
   }
 

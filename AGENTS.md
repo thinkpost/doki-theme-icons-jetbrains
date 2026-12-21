@@ -25,3 +25,14 @@
   (parse `<toolWindow icon="...">` in plugin.xml, then resolve `XxxIcons.class` constant pool strings;
   some plugins resolve icon paths at runtime, e.g. Qoder CN via `ProductDefinition`).
 - Analysis scratch files live in `tmp/iconwork/` (gitignored, not needed for builds).
+
+## Brand icon recoloring (third-party plugins)
+
+- `BrandedIconColorizerProvider.kt` rewrites fill/stroke/stop-color of whitelisted icon paths to the
+  theme's `iconAccent` color, keeping original shapes. Do NOT add shape mappings for these paths.
+- To adapt another plugin's tool window icon: find its jars under
+  `%APPDATA%/JetBrains/PhpStorm2026.3/plugins/<plugin>/lib`, extract `<toolWindow icon="...">` from
+  plugin.xml, resolve class constants to `*.svg` strings in the icon class constant pool, then add the
+  svg file suffixes (including `_dark` and `@20x20` variants) to `BRANDED_ICON_SUFFIXES`.
+- Only safe for monochrome icons (all current entries are single-color `#6C707E`/`#CED0D6`/`#0F0D0C`);
+  multi-color logos would be flattened to a single accent silhouette.
