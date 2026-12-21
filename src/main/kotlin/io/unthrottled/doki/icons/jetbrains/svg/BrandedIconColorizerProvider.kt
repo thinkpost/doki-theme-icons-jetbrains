@@ -55,7 +55,10 @@ class BrandedIconColorizerProvider(private val dokiTheme: DokiTheme) : PatcherPr
     }
 
   private val digest =
-    toLongArray(("branded" + dokiTheme.id + dokiTheme.version).toByteArray(Charsets.UTF_8))
+    toLongArray(
+      ("branded" + dokiTheme.id + dokiTheme.version + BRANDED_ICON_SUFFIXES.joinToString("|"))
+        .toByteArray(Charsets.UTF_8),
+    )
 
   override fun digest(): LongArray = digest
 }
