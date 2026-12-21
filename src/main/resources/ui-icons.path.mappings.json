@@ -1121,18 +1121,6 @@
     "iconName": "watch.svg"
   },
   {
-    "originalPath": "/qoder/icons/qoder_toolwindow.svg",
-    "iconName": "ghost.svg"
-  },
-  {
-    "originalPath": "/icons/copilot_tools_window.svg",
-    "iconName": "neko_glyph.svg"
-  },
-  {
-    "originalPath": "/icons/toolwindow.svg",
-    "iconName": "light_house.svg"
-  },
-  {
     "originalPath": "/expui/run/run.svg",
     "iconName": "play_solid.svg"
   },
@@ -1675,25 +1663,5 @@
   {
     "originalPath": "/expui/inline/searchHistory.svg",
     "iconName": "search_right_chevron_down.svg"
-  },
-  {
-    "originalPath": "/qodercn/icons/qodercn_logo_13.svg",
-    "iconName": "ghost.svg"
-  },
-  {
-    "originalPath": "/qodercn/icons/qodercn_logo_16.svg",
-    "iconName": "ghost.svg"
-  },
-  {
-    "originalPath": "/qodercn/icons/qodercn_logo_20.svg",
-    "iconName": "ghost.svg"
-  },
-  {
-    "originalPath": "/qodercn/icons/qodercn_statusbar_disabled.svg",
-    "iconName": "ghost.svg"
-  },
-  {
-    "originalPath": "/qodercn/icons/qodercn_statusbar_nologged.svg",
-    "iconName": "ghost.svg"
   }
 ]

@@ -28,6 +28,7 @@ class ComposedSVGColorizerProvider(
       colorizer,
       replacer,
       dokiThemePayload.colorPatcher,
+      BrandedIconColorizerProvider(dokiThemePayload.dokiTheme),
     )
       .distinct()
 
