@@ -14,6 +14,7 @@ import io.unthrottled.doki.icons.jetbrains.config.Config;
 import io.unthrottled.doki.icons.jetbrains.config.IconConfigListener;
 import io.unthrottled.doki.icons.jetbrains.config.IconSettings;
 import io.unthrottled.doki.icons.jetbrains.config.IconSettingsModel;
+import io.unthrottled.doki.icons.jetbrains.config.ThemeComboItem;
 import io.unthrottled.doki.icons.jetbrains.integrations.PluginService;
 import io.unthrottled.doki.icons.jetbrains.tools.PluginMessageBundle;
 import org.jetbrains.annotations.NonNls;
@@ -33,7 +34,7 @@ public class IconSettingsUI implements SearchableConfigurable, Configurable.NoSc
 
 
   private JPanel rootPane;
-  private JComboBox currentThemeWomboComboBox;
+  private JComboBox<ThemeComboItem> currentThemeWomboComboBox;
   private JCheckBox syncWithDokiThemeCheckBox;
   private JCheckBox UIIconsCheckBox;
   private JCheckBox foldersCheckBox;
@@ -135,11 +136,49 @@ public class IconSettingsUI implements SearchableConfigurable, Configurable.NoSc
     config.setSyncWithDokiTheme(syncWithDokiThemeCheckBox.isSelected());
     config.setMyIcons(myIconsCheckBox.isSelected());
 
+    IconSettingsModel newState = iconSettingsModel.copy(
+      iconSettingsModel.isUIIcons(),
+      iconSettingsModel.isNamedFileIcons(),
+      iconSettingsModel.isGlyphIcons(),
+      iconSettingsModel.isNamedFolderIcons(),
+      iconSettingsModel.isMyIcons(),
+      iconSettingsModel.getCurrentThemeId(),
+      iconSettingsModel.getSyncWithDokiTheme()
+    );
     ApplicationManager.getApplication()
       .getMessageBus()
       .syncPublisher(IconConfigListener.getTOPIC())
-      .iconConfigUpdated(initialIconSettingsModel, iconSettingsModel);
-    initialIconSettingsModel = iconSettingsModel;
+      .iconConfigUpdated(initialIconSettingsModel, newState);
+    initialIconSettingsModel = newState;
+  }
+
+  @Override
+  public void reset() {
+    iconSettingsModel.setUIIcons(initialIconSettingsModel.isUIIcons());
+    iconSettingsModel.setNamedFileIcons(initialIconSettingsModel.isNamedFileIcons());
+    iconSettingsModel.setGlyphIcons(initialIconSettingsModel.isGlyphIcons());
+    iconSettingsModel.setNamedFolderIcons(initialIconSettingsModel.isNamedFolderIcons());
+    iconSettingsModel.setMyIcons(initialIconSettingsModel.isMyIcons());
+    iconSettingsModel.setCurrentThemeId(initialIconSettingsModel.getCurrentThemeId());
+    iconSettingsModel.setSyncWithDokiTheme(initialIconSettingsModel.getSyncWithDokiTheme());
+
+    UIIconsCheckBox.setSelected(initialIconSettingsModel.isUIIcons());
+    filesCheckBox.setSelected(initialIconSettingsModel.isNamedFileIcons());
+    PSICheckBox.setSelected(initialIconSettingsModel.isGlyphIcons());
+    foldersCheckBox.setSelected(initialIconSettingsModel.isNamedFolderIcons());
+    myIconsCheckBox.setSelected(initialIconSettingsModel.isMyIcons());
+    syncWithDokiThemeCheckBox.setSelected(initialIconSettingsModel.getSyncWithDokiTheme());
+    currentThemeWomboComboBox.setEnabled(!initialIconSettingsModel.getSyncWithDokiTheme() ||
+      !PluginService.INSTANCE.isDokiThemeInstalled());
+
+    javax.swing.ComboBoxModel<ThemeComboItem> comboModel = currentThemeWomboComboBox.getModel();
+    for (int i = 0; i < comboModel.getSize(); i++) {
+      ThemeComboItem item = comboModel.getElementAt(i);
+      if (item != null && item.getId().equals(initialIconSettingsModel.getCurrentThemeId())) {
+        currentThemeWomboComboBox.setSelectedItem(item);
+        break;
+      }
+    }
   }
 
   private void createUIComponents() {
