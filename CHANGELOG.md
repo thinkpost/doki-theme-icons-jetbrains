@@ -4,6 +4,14 @@
 
 ## [Unreleased]
 
+#  88.5-1.6.5 [Brand Icon Recoloring & Settings Fix]
+
+- Third-party plugin tool window icons (Qoder CN, Tencent Cloud CodeBuddy, Laravel Idea, Kilo Code, JetBrains Air) now keep their original shape and are re-colored with the current theme's accent color instead of being replaced
+- Fixed branded icons not being re-colored because of stale entries in the persistent icon cache
+- Fixed the settings Apply button staying disabled after the first apply
+- Fixed settings change listeners not reacting because of the same state aliasing issue
+
+
 #  88.5-1.6.4 [New UI Icon Mappings]
 
 - Added icon mappings for the new UI `/expui` icon paths, so tool window stripe icons (Project, Run, Debug, Commit, TODO, Problems, Terminal, Services, ...) are themed again

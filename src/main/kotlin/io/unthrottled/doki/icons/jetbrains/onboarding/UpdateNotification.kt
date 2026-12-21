@@ -23,18 +23,21 @@ private fun buildUpdateMessage(): String =
   """
   What's New?<br>
   <ul>
-    <li>Added initial 2026.3 build support.</li>
-    <li>Bundled the JSON library no longer shipped by the platform, so icons work in all 2026.3 IDEs.</li>
+    <li>New UI tool window stripe icons are themed again.</li>
+    <li>Third-party plugin icons (Qoder, CodeBuddy, Kilo Code, Air, ...) keep their shape and are tinted with the theme accent color.</li>
+    <li>Fixed the settings Apply button staying disabled after the first apply.</li>
   </ul>
   更新内容<br>
   <ul>
-    <li>新增对 2026.3 版本 IDE 的支持。</li>
-    <li>内置了平台不再附带的 JSON 库，图标可在所有 2026.3 IDE 中正常使用。</li>
+    <li>新 UI 工具窗口条纹图标恢复主题化。</li>
+    <li>第三方插件图标（Qoder、CodeBuddy、Kilo Code、Air 等）保留原始形状，改为渲染主题强调色。</li>
+    <li>修复设置页「应用」按钮首次点击后失效的问题。</li>
   </ul>
   更新內容<br>
   <ul>
-    <li>新增對 2026.3 版本 IDE 的支援。</li>
-    <li>內建了平台不再附帶的 JSON 函式庫，圖示可在所有 2026.3 IDE 中正常使用。</li>
+    <li>新 UI 工具視窗條紋圖示恢復主題化。</li>
+    <li>第三方外掛圖示（Qoder、CodeBuddy、Kilo Code、Air 等）保留原始形狀，改為渲染主題強調色。</li>
+    <li>修復設定頁「套用」按鈕首次點擊後失效的問題。</li>
   </ul>
   <br>See the <a href="https://github.com/doki-theme/doki-theme-icons-jetbrains#documentation">documentation</a> for features, usages, and configurations.
   <br>The <a href="https://github.com/doki-theme/doki-theme-icons-jetbrains/blob/master/CHANGELOG.md">changelog</a> is available for more details.
