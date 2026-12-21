@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+#  88.5-1.6.3 [Centered Update Notification]
+
+- The update notification is now shown centered in the IDE window
+
 #  88.5-1.6.2 [2026.3 Build Support]
 
 - Lowest supported version is now 2026.3

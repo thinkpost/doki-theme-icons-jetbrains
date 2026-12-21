@@ -13,6 +13,9 @@ import icons.DokiThemeIconz.PLUGIN_ICON
 import io.unthrottled.doki.icons.jetbrains.Constants.PLUGIN_NAME
 import io.unthrottled.doki.icons.jetbrains.tools.BalloonTools.fetchBalloonParameters
 import org.intellij.lang.annotations.Language
+import java.awt.Rectangle
+import javax.swing.RootPaneContainer
+import javax.swing.SwingUtilities
 
 @Suppress("MaxLineLength")
 @Language("HTML")
@@ -102,12 +105,22 @@ object UpdateNotification {
         NotificationsManagerImpl.createBalloon(
           ideFrame,
           updateNotification,
-          true,
+          false,
           false,
           BalloonLayoutData.fullContent(),
           Disposer.newDisposable(),
         )
-      balloon.show(notificationPosition, Balloon.Position.atLeft)
+      val window = SwingUtilities.getWindowAncestor(ideFrame.component)
+      val layeredPane = (window as? RootPaneContainer)?.layeredPane
+      if (layeredPane != null && layeredPane.width > 0 && layeredPane.height > 0) {
+        val balloonSize = balloon.preferredSize
+        val x = ((layeredPane.width - balloonSize.width) / 2).coerceAtLeast(0)
+        val y = ((layeredPane.height - balloonSize.height) / 2).coerceAtLeast(0)
+        balloon.setBounds(Rectangle(x, y, balloonSize.width, balloonSize.height))
+        balloon.show(layeredPane)
+      } else {
+        balloon.show(notificationPosition, Balloon.Position.atLeft)
+      }
     } catch (e: Throwable) {
       updateNotification.notify(project)
     }
