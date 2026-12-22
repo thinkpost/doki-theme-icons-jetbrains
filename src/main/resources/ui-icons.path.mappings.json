@@ -1663,5 +1663,113 @@
   {
     "originalPath": "/expui/inline/searchHistory.svg",
     "iconName": "search_right_chevron_down.svg"
+  },
+  {
+    "originalPath": "/qodercn/icons/qodercn_logo_13.svg",
+    "iconName": "brand_qoder.svg"
+  },
+  {
+    "originalPath": "/qodercn/icons/qodercn_logo_13_dark.svg",
+    "iconName": "brand_qoder.svg"
+  },
+  {
+    "originalPath": "/qodercn/icons/qodercn_logo_16.svg",
+    "iconName": "brand_qoder.svg"
+  },
+  {
+    "originalPath": "/qodercn/icons/qodercn_logo_16_dark.svg",
+    "iconName": "brand_qoder.svg"
+  },
+  {
+    "originalPath": "/qodercn/icons/qodercn_logo_20.svg",
+    "iconName": "brand_qoder.svg"
+  },
+  {
+    "originalPath": "/qodercn/icons/qodercn_logo_20_dark.svg",
+    "iconName": "brand_qoder.svg"
+  },
+  {
+    "originalPath": "/qodercn/icons/qodercn_statusbar_disabled.svg",
+    "iconName": "brand_qoder.svg"
+  },
+  {
+    "originalPath": "/qodercn/icons/qodercn_statusbar_nologged.svg",
+    "iconName": "brand_qoder.svg"
+  },
+  {
+    "originalPath": "/qodercn/icons/qodercn_statusbar_nologged_dark.svg",
+    "iconName": "brand_qoder.svg"
+  },
+  {
+    "originalPath": "/icons/copilot_tools_window.svg",
+    "iconName": "brand_codebuddy.svg"
+  },
+  {
+    "originalPath": "/icons/copilot_tools_window_dark.svg",
+    "iconName": "brand_codebuddy.svg"
+  },
+  {
+    "originalPath": "/icons/copilot_tools_window@20x20.svg",
+    "iconName": "brand_codebuddy.svg"
+  },
+  {
+    "originalPath": "/icons/copilot_tools_window@20x20_dark.svg",
+    "iconName": "brand_codebuddy.svg"
+  },
+  {
+    "originalPath": "/icons/toolwindow.svg",
+    "iconName": "brand_laravel.svg"
+  },
+  {
+    "originalPath": "/icons/toolwindow_dark.svg",
+    "iconName": "brand_laravel.svg"
+  },
+  {
+    "originalPath": "/icons/kilo.svg",
+    "iconName": "brand_kilo.svg"
+  },
+  {
+    "originalPath": "/icons/kilo_dark.svg",
+    "iconName": "brand_kilo.svg"
+  },
+  {
+    "originalPath": "/icons/kilo@20x20.svg",
+    "iconName": "brand_kilo.svg"
+  },
+  {
+    "originalPath": "/icons/kilo@20x20_dark.svg",
+    "iconName": "brand_kilo.svg"
+  },
+  {
+    "originalPath": "/icons/air.svg",
+    "iconName": "brand_air.svg"
+  },
+  {
+    "originalPath": "/icons/air_dark.svg",
+    "iconName": "brand_air.svg"
+  },
+  {
+    "originalPath": "/icons/air@20x20.svg",
+    "iconName": "brand_air.svg"
+  },
+  {
+    "originalPath": "/icons/air@20x20_dark.svg",
+    "iconName": "brand_air.svg"
+  },
+  {
+    "originalPath": "/icons/chatToolWindowOpened.svg",
+    "iconName": "brand_air_chat_open.svg"
+  },
+  {
+    "originalPath": "/icons/chatToolWindowOpened_dark.svg",
+    "iconName": "brand_air_chat_open.svg"
+  },
+  {
+    "originalPath": "/icons/chatToolWindowClosed.svg",
+    "iconName": "brand_air_chat_closed.svg"
+  },
+  {
+    "originalPath": "/icons/chatToolWindowClosed_dark.svg",
+    "iconName": "brand_air_chat_closed.svg"
   }
 ]
