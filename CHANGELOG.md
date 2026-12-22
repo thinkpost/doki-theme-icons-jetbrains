@@ -4,6 +4,12 @@
 
 ## [Unreleased]
 
+#  88.5-1.6.7 [Theme-Adaptive Two-Tone Icons]
+
+- The two-tone icons converted from monochrome artwork now follow the active doki theme: their base color uses the theme palette and updates when switching themes, details stay white
+- Plugin upgrades now automatically invalidate stale entries in the persistent icon cache
+
+
 #  88.5-1.6.6 [Two-Tone Icons]
 
 - Converted all monochrome icons to two-tone artwork (terminal, problems, run, debug, settings, locks, database, ratings, ...)

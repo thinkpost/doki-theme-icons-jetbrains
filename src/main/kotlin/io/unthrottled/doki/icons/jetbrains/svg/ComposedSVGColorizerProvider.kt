@@ -1,6 +1,7 @@
 package io.unthrottled.doki.icons.jetbrains.svg
 
 import com.intellij.util.io.DigestUtil
+import io.unthrottled.doki.icons.jetbrains.DokiThemeIcons
 import io.unthrottled.doki.icons.jetbrains.shared.toByteArray
 import io.unthrottled.doki.icons.jetbrains.shared.toLongArray
 import io.unthrottled.doki.icons.jetbrains.themes.DokiThemePayload
@@ -39,6 +40,9 @@ class ComposedSVGColorizerProvider(
     patcherProviders.forEach { patchers ->
       shaDigest.update(toByteArray(patchers.digest()))
     }
+    shaDigest.update(
+      DokiThemeIcons.getVersion().orElse("unknown").toByteArray(Charsets.UTF_8),
+    )
     digest = toLongArray(shaDigest.digest())
   }
 
