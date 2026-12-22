@@ -36,3 +36,14 @@
   svg file suffixes (including `_dark` and `@20x20` variants) to `BRANDED_ICON_SUFFIXES`.
 - Only safe for monochrome icons (all current entries are single-color `#6C707E`/`#CED0D6`/`#0F0D0C`);
   multi-color logos would be flattened to a single accent silhouette.
+
+## Two-tone icon artwork (iconSource fork)
+
+- The icon artwork source of truth is the `iconSource/` clone (upstream `doki-theme/doki-theme-icons`,
+  frozen upstream since 2023-03). The build WIPES `src/main/resources/doki/icons` and re-copies
+  used icons from `iconSource/icons/{exported,generated,oneOffs}` — never edit resources directly.
+- Local two-tone conversions are committed in the iconSource clone's own git (commit 5cc155a).
+  NOT pushed anywhere — upstream is read-only. If the clone is ever re-created, the artwork is lost;
+  consider forking `doki-theme/doki-theme-icons` to the thinkpost org and pushing there.
+- Conversion tooling + render-preview loop in `tmp/iconwork/` (svgpath.py splitter, convert.py,
+  batch*.py configs, render_sheet.py + headless Edge screenshots).
