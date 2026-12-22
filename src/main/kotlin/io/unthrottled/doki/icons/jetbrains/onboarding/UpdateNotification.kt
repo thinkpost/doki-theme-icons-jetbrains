@@ -23,24 +23,24 @@ private fun buildUpdateMessage(): String =
   """
   What's New?<br>
   <ul>
-    <li>New UI tool window stripe icons are themed again.</li>
-    <li>Third-party plugin icons (Qoder, CodeBuddy, Kilo Code, Air, ...) keep their shape and are tinted with the theme accent color.</li>
-    <li>Fixed the settings Apply button staying disabled after the first apply.</li>
+    <li>All monochrome icons are now two-tone artwork in a consistent blue &amp; white style.</li>
+    <li>Third-party plugin icons (Qoder, CodeBuddy, Laravel, Kilo Code, Air) keep their original shapes as two-tone icons.</li>
+    <li>Fixed the Qoder CN status bar icon rendering oversized.</li>
   </ul>
   更新内容<br>
   <ul>
-    <li>新 UI 工具窗口条纹图标恢复主题化。</li>
-    <li>第三方插件图标（Qoder、CodeBuddy、Kilo Code、Air 等）保留原始形状，改为渲染主题强调色。</li>
-    <li>修复设置页「应用」按钮首次点击后失效的问题。</li>
+    <li>全部单色图标重制为蓝白双色风格。</li>
+    <li>第三方插件图标（Qoder、CodeBuddy、Laravel、Kilo Code、Air）保留原始形状并呈现双色效果。</li>
+    <li>修复 Qoder CN 状态栏图标显示过大的问题。</li>
   </ul>
   更新內容<br>
   <ul>
-    <li>新 UI 工具視窗條紋圖示恢復主題化。</li>
-    <li>第三方外掛圖示（Qoder、CodeBuddy、Kilo Code、Air 等）保留原始形狀，改為渲染主題強調色。</li>
-    <li>修復設定頁「套用」按鈕首次點擊後失效的問題。</li>
+    <li>全部單色圖示重製為藍白雙色風格。</li>
+    <li>第三方外掛圖示（Qoder、CodeBuddy、Laravel、Kilo Code、Air）保留原始形狀並呈現雙色效果。</li>
+    <li>修復 Qoder CN 狀態列圖示顯示過大的問題。</li>
   </ul>
-  <br>See the <a href="https://github.com/doki-theme/doki-theme-icons-jetbrains#documentation">documentation</a> for features, usages, and configurations.
-  <br>The <a href="https://github.com/doki-theme/doki-theme-icons-jetbrains/blob/master/CHANGELOG.md">changelog</a> is available for more details.
+  <br>See the <a href="https://github.com/thinkpost/doki-theme-icons-jetbrains#documentation">documentation</a> for features, usages, and configurations.
+  <br>The <a href="https://github.com/thinkpost/doki-theme-icons-jetbrains/blob/main/CHANGELOG.md">changelog</a> is available for more details.
   <br><br>
   Thanks for downloading! / 感谢下载！/ 感謝下載！
   </div>

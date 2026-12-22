@@ -4,6 +4,14 @@
 
 ## [Unreleased]
 
+#  88.5-1.6.6 [Two-Tone Icons]
+
+- Converted all monochrome icons to two-tone artwork (terminal, problems, run, debug, settings, locks, database, ratings, ...)
+- Third-party plugin brand icons (Qoder CN, Tencent Cloud CodeBuddy, Laravel Idea, Kilo Code, JetBrains Air) keep their original shapes and are now rendered as two-tone icons instead of a single flat color
+- Unified the converted icons to a fixed blue + white color scheme that stays consistent across all themes
+- Fixed the Qoder CN status bar icon rendering oversized
+
+
 #  88.5-1.6.5 [Brand Icon Recoloring & Settings Fix]
 
 - Third-party plugin tool window icons (Qoder CN, Tencent Cloud CodeBuddy, Laravel Idea, Kilo Code, JetBrains Air) now keep their original shape and are re-colored with the current theme's accent color instead of being replaced
